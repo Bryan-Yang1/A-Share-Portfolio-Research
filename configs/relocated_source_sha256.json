@@ -1,0 +1,39 @@
+{
+  "rf_rf_v2/alpha.py": {
+    "archived": [
+      "9906f686705de5c844a6536205cd4c9c34cafdaaec0bac8f0b59abb3fbc70afb",
+      "fdf46b368827c825055b5e325003b368a9e4b7175386f316976e748f545be355"
+    ],
+    "current": "9906f686705de5c844a6536205cd4c9c34cafdaaec0bac8f0b59abb3fbc70afb"
+  },
+  "rf_rf_v2_11/pipeline.py": {
+    "archived": [
+      "aa034fc8eafb0f476adf685f2a3d8a3c5c8f95f71ff1a2ec5282383ce7250c8f"
+    ],
+    "current": "ea8ec921f0c8258a9deab80c01f23925d487813dac5d6b0e8c74aaed5884561c"
+  },
+  "rf_rf_v2_2/index_data.py": {
+    "archived": [
+      "780c791d316b0454f2eca6061a1150582c5058c3cd14aaa83849a9ebe7572b2c"
+    ],
+    "current": "df37d6f02555d45ac4a5e676b029c1f00d51a481ae15194528c2393d447788b7"
+  },
+  "rf_rf_v2_drawdown/attribution.py": {
+    "archived": [
+      "701438fb53511c7ac56118f2e254573ed81f813de7edf59075584d9069686f7e"
+    ],
+    "current": "bb1101bdec3f9143952c0cb938eff2fc2a78efa23d4cfcc1a91a6eb7ae147c07"
+  },
+  "rf_rf_v2_drawdown/execution.py": {
+    "archived": [
+      "19e9adfe7f7f6114ee4f4b85ac4bc314c75d7a74ca7453da4b97494d5ca0ff44"
+    ],
+    "current": "0b25aacbc4ef80a2f14257f0ce9f6446dc020ad465220b64c13b01e54d8ce907"
+  },
+  "rf_rf_v5/portfolio.py": {
+    "archived": [
+      "8895a8fd56c2c431c7d9f618e6fe986f6a2526bf3f32f3b43781694db47b7be6"
+    ],
+    "current": "ec2764d59fefe6b22c754bd1c25347d46c03b2b21e8404380e110b0ff7ad33b2"
+  }
+}

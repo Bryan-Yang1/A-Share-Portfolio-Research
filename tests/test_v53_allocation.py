@@ -2,17 +2,17 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from rf_rf_v5_3.evaluation import run_m4, run_m5
-from rf_rf_v5_3.inputs import DecisionInputs
-from rf_rf_v5_3.ledger import run_allocation_backtest
-from rf_rf_v5_3.optimization import (
+from asset_allocation.workflow import run_m4, run_m5
+from data_preparation.global_inputs import DecisionInputs
+from portfolio_execution.allocation_ledger import run_allocation_backtest
+from asset_allocation.optimization import (
     M5_METHODS,
     build_m5_targets,
     hierarchical_risk_parity_weights,
     m5_arm_name,
     minimum_variance_weights,
 )
-from rf_rf_v5_3.risk import build_m4_targets, m4_arm_name
+from risk_control.volatility import build_m4_targets, m4_arm_name
 
 
 ASSETS = ("IVV", "BIL", "IEF", "GLD", "AQMIX")

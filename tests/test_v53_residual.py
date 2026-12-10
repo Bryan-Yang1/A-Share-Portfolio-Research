@@ -1,7 +1,7 @@
 import numpy as np
 import pandas as pd
 
-from rf_rf_v5_3.residual import evaluate_cohort
+from evaluation.selection_residuals import evaluate_cohort
 
 
 def synthetic_cohort():

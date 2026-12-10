@@ -3,6 +3,8 @@
 import json
 from pathlib import Path
 
+from data_preparation.archive_sources import SOURCE_DIRECTORIES, source_location
+
 
 MARKER = Path(".local-workspace.json")
 STOCK_RUN = "run_20261115T185230Z_ef1b97"
@@ -30,16 +32,18 @@ def archived_path(root, value):
     """Map an absolute path recorded by an earlier run to this release tree."""
     path = Path(value)
     root = Path(root)
-    if not path.is_absolute() or path.is_relative_to(root):
-        return path
+    if not path.is_absolute():
+        return source_location(path)
+    if path.is_relative_to(root):
+        return root / source_location(path.relative_to(root))
     anchors = {
-        "outputs", "configs", "rf_rf_v2", "change_in_point_rf_rf_v1",
+        "outputs", "configs",
         "feature_construction_output", "RF_RF_v5_cache",
         "change-in-point_RF-RF_v1_output", "change-in-point_RF-RF_v1_cache",
-    }
+    } | SOURCE_DIRECTORIES.keys()
     for index, part in enumerate(path.parts):
         if part in anchors:
-            return root.joinpath(*path.parts[index:])
+            return root / source_location(Path(*path.parts[index:]))
     return path
 
 
@@ -59,7 +63,7 @@ def read_archived_json(root, path):
 
 def stock_configuration(root, run_dir):
     """Use the saved effective stock parameters with a local market configuration."""
-    from rf_rf_v5.config import load_config
+    from stock_selection.config import load_config
 
     local, market = load_config(root)
     stock = read_archived_json(root, Path(run_dir) / "config.json")
