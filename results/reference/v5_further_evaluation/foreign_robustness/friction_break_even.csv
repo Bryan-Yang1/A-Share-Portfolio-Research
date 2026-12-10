@@ -1,0 +1,5 @@
+fx_mode,friction,break_even,search_upper,no_friction_gap_terminal_nav,upper_bound_gap_terminal_nav
+observed_spot_fx,annual_foreign_holding_drag,0.04053015891579714,0.2,1.0211280768708093,-3.335153227351028
+observed_spot_fx,additional_fee_bps_per_foreign_trade,604.6707377650837,5000.0,1.0211280768708093,-4.800208398941731
+constant_fx_counterfactual,annual_foreign_holding_drag,0.033020364012165106,0.2,0.8197681703652862,-3.4446218361046412
+constant_fx_counterfactual,additional_fee_bps_per_foreign_trade,505.1651022088505,5000.0,0.8197681703652862,-4.7692586913848665

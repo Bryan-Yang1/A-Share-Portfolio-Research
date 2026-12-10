@@ -1,0 +1,38 @@
+{
+  "feature_run": "feature_construction_output/run_20261115T155655Z_f1da5d",
+  "v4_reference_run": "outputs/runs/run_20261115T064539Z_17d9b3",
+  "run": {
+    "start_date": "2012-01-01",
+    "end_date": null
+  },
+  "models": {
+    "mode": "exploratory",
+    "training_months": 24,
+    "label_tail_fraction": 0.30,
+    "exploratory_cohort_coverage": 0.95,
+    "minimum_training_factor_coverage": 0.70,
+    "minimum_admitted_factors": 1,
+    "n_trees_rf1": 100,
+    "n_trees_rf2": 500,
+    "max_depth": 10,
+    "min_samples_leaf": 50,
+    "max_features": "sqrt",
+    "random_state": 42,
+    "feature_retention": 0.80,
+    "importance_repeats": 3,
+    "importance_max_rows_per_month": 100,
+    "prediction_group_permutation": true,
+    "n_jobs": 1
+  },
+  "preprocessing": {
+    "winsor_mad_multiplier": 5.0,
+    "minimum_finite_industry_peers": 5
+  },
+  "v5": {
+    "target_holdings": 120,
+    "industry_weight_cap": 0.15,
+    "liquidity_min_adv_cny": null,
+    "market_benchmark": "000985.CSI",
+    "sensitivity_benchmark": "000300.SH"
+  }
+}

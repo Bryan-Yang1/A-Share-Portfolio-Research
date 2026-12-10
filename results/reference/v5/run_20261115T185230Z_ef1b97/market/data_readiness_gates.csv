@@ -1,0 +1,10 @@
+gate,verified,qualification
+financial_release_vintages,False,Latest downloads do not prove originally released values
+ST_positive_list_completeness,False,Missing names treated non-ST only on covered snapshot dates in exploratory mode
+membership_knowledge_dates,False,Calendar-effective in/out dates do not establish announcement-time availability
+security_identity_history,False,Identifier/name/master files are not a verified corporate-identity event history
+official_exchange_calendar,False,UNION_OF_OBSERVED_STOCK_QUOTES; NOT_VERIFIED_OFFICIAL_CALENDAR
+daily_price_limits,False,Presence still needs source coverage validation
+daily_suspensions,False,Presence still needs source coverage validation
+corporate_actions_terminal_outcomes,False,Adjusted-price research ledger is a proxy until verified
+historical_cost_schedule,False,Illustrative bps assumptions are separate

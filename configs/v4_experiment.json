@@ -1,0 +1,85 @@
+{
+  "minimum_valid_months": 11,
+  "minimum_labeled_rows": 660,
+  "earlier_extension_max_months": 12,
+  "effective_max_age_months": [
+    1,
+    2,
+    3
+  ],
+  "injection_seed": 42,
+  "injection_start": "2017-01-01",
+  "injection_end": "2024-12-31",
+  "arms": {
+    "V2_A0": {
+      "cohort_policy": "A0_original",
+      "model_fallback": "none",
+      "max_age_months": null,
+      "target_budget": "v2_original",
+      "unavailable_target_policy": "sell_only"
+    },
+    "V4_B0": {
+      "cohort_policy": "A0_original",
+      "model_fallback": "none",
+      "max_age_months": null,
+      "target_budget": "stock_only_full_target",
+      "unavailable_target_policy": "predeclared_eligible_stock_contingency"
+    },
+    "V4_A2": {
+      "cohort_policy": "A2_valid_only",
+      "model_fallback": "none",
+      "max_age_months": null,
+      "target_budget": "stock_only_full_target",
+      "unavailable_target_policy": "predeclared_eligible_stock_contingency"
+    },
+    "V4_A3": {
+      "cohort_policy": "A3_prior_valid_replacement",
+      "model_fallback": "none",
+      "max_age_months": null,
+      "target_budget": "stock_only_full_target",
+      "unavailable_target_policy": "predeclared_eligible_stock_contingency"
+    },
+    "V4_A2_A1": {
+      "cohort_policy": "A2_valid_only",
+      "model_fallback": "A1_last_good_bounded",
+      "max_age_months": 3,
+      "target_budget": "stock_only_full_target",
+      "unavailable_target_policy": "predeclared_eligible_stock_contingency"
+    },
+    "V4_A3_A1": {
+      "cohort_policy": "A3_prior_valid_replacement",
+      "model_fallback": "A1_last_good_bounded",
+      "max_age_months": 3,
+      "target_budget": "stock_only_full_target",
+      "unavailable_target_policy": "predeclared_eligible_stock_contingency"
+    },
+    "V4_A2_A1_AGE1": {
+      "cohort_policy": "A2_valid_only",
+      "model_fallback": "A1_last_good_bounded",
+      "max_age_months": 1,
+      "target_budget": "stock_only_full_target",
+      "unavailable_target_policy": "predeclared_eligible_stock_contingency"
+    },
+    "V4_A3_A1_AGE1": {
+      "cohort_policy": "A3_prior_valid_replacement",
+      "model_fallback": "A1_last_good_bounded",
+      "max_age_months": 1,
+      "target_budget": "stock_only_full_target",
+      "unavailable_target_policy": "predeclared_eligible_stock_contingency"
+    },
+    "V4_A2_A1_AGE2": {
+      "cohort_policy": "A2_valid_only",
+      "model_fallback": "A1_last_good_bounded",
+      "max_age_months": 2,
+      "target_budget": "stock_only_full_target",
+      "unavailable_target_policy": "predeclared_eligible_stock_contingency"
+    },
+    "V4_A3_A1_AGE2": {
+      "cohort_policy": "A3_prior_valid_replacement",
+      "model_fallback": "A1_last_good_bounded",
+      "max_age_months": 2,
+      "target_budget": "stock_only_full_target",
+      "unavailable_target_policy": "predeclared_eligible_stock_contingency"
+    }
+  }
+}

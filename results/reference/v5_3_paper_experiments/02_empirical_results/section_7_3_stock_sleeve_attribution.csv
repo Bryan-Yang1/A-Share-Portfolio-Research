@@ -1,0 +1,8 @@
+component,annualized_arithmetic_contrib
+CSI All Share Market Return (100% Invested Reference),0.07618090380380255
+Internal Cash Drag / Market Timing Effect,0.000493724306956648
+Gross Active Equity Selection + Industry Alpha,0.16455680167660772
+  of which: CITIC L1 Industry Allocation (Brinson),
+  of which: Within-Industry Stock Selection (Brinson),
+Modeled A-Share Trading Costs (Commission + Slippage),-0.01648868501548599
+Total Net V5 A-Share Sleeve Arithmetic Return,0.22474274477188091

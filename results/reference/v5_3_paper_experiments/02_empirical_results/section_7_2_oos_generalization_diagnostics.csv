@@ -1,0 +1,2 @@
+total_grid_configurations,best_is_config_id,best_is_spec,best_is_dev_sharpe,best_is_holdout_sharpe,canonical_dev_sharpe,canonical_holdout_sharpe,canonical_is_rank,canonical_oos_percentile,grid_is_oos_sharpe_spearman,grid_is_oos_calmar_spearman,top_quartile_below_median_oos_share_pbo,median_grid_oos_sharpe
+192,CFG_104,"opt=MIN_VAR, vol=16%, sat_lb=12M, v5=3M/12M, com=30",1.5211665927403413,0.6106077441501057,1.4722205883420407,0.6592021319166939,40,0.5052083333333334,0.027141035726880616,0.0408777093562651,0.5416666666666666,0.6562057868051112

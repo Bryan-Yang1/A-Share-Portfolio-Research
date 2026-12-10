@@ -1,0 +1,3 @@
+sample,months,total_pairs,resolved_pairs,mean_paired_rf_minus_style
+exact_open,150,18000,17512,0.0038773815370941158
+resolved,150,18000,17827,0.0036480194596553014

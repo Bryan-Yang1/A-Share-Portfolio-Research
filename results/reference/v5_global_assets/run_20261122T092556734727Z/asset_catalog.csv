@@ -1,0 +1,16 @@
+asset_id,name,currency,provider,symbol,level_kind,calendar,live_from,use
+SP500_GROSS_TR,S&P 500 Gross Total Return,USD,yahoo,^SP500TR,gross_total_return_index,XNYS,,reference
+IVV,iShares Core S&P 500 ETF,USD,yahoo,IVV,adjusted_close,XNYS,2000-05-15,core
+BIL,State Street SPDR 1–3 Month T-Bill ETF,USD,yahoo,BIL,adjusted_close,XNYS,2007-05-25,core
+IEF,iShares 7–10 Year Treasury Bond ETF,USD,yahoo,IEF,adjusted_close,XNYS,2002-07-22,core
+USD_CNY,"Fed H.10 noon USD/CNY, CNY per USD",CNY/USD,fred,DEXCHUS,fx_fixing,,,core
+SGE_AU9999,"SGE Au99.99 bullion, CNY per gram",CNY,sge,Au99.99,spot_close,XSHG,,reference
+GLD,"SPDR Gold Shares, USD bullion proxy",USD,yahoo,GLD,adjusted_close,XNYS,2004-11-18,core
+SSE_518880,Huaan Gold ETF,CNY,china_etf,518880,adjusted_close,XSHG,2013-07-29,local_vehicle
+SSE_513500,Bosera S&P 500 ETF (QDII),CNY,china_etf,513500,adjusted_close,XSHG,2014-01-15,local_vehicle
+MSCI_ACWI_EX_CHINA_NET_TR,MSCI ACWI ex China Net Total Return,USD,export,MSCI ACWI ex China (USD Net),net_total_return_index,,2015-10-09,reference
+URTH,"iShares MSCI World ETF, developed-market equity proxy",USD,yahoo,URTH,adjusted_close,XNYS,2012-01-10,second_pass
+SG_TREND,SG Trend Index,USD,export,NEIXCTAT Index,index_level,,,reference
+AQMIX,"AQR Managed Futures Strategy Fund, Class I",USD,yahoo,AQMIX,adjusted_nav,XNYS,2010-01-05,second_pass
+DBMF,iMGP DBi Managed Futures Strategy ETF,USD,yahoo,DBMF,adjusted_close,XNYS,2019-05-07,second_pass
+CNY_CASH,Zero-yield CNY cash control,CNY,local,CASH,constant_cash_level,XSHG,,core

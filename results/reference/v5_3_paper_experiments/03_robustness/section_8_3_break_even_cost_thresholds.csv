@@ -1,0 +1,6 @@
+break_even_test,benchmark_hurdle_value,break_even_fee_bps_per_side,multiple_of_baseline_10bp
+Foreign Overlay Fee (bps) where Satellites Break Even vs Timed Cash-Only Vol18 (CAGR),0.13855061947308456,165.46274230212293,16.546274230212294
+Uniform Overlay + V5 Resize Fee (bps) to Match Passive 80/20 Global Benchmark CAGR,0.061029620212039504,411.0301593690612,41.10301593690612
+Uniform Overlay + V5 Resize Fee (bps) to Match Passive 80/20 Global Benchmark Sharpe,0.4186462346038506,453.26771715740017,45.326771715740016
+Uniform Overlay + V5 Resize Fee (bps) to Match CSI All Share Index CAGR,0.05201585747651305,451.3425150932931,45.13425150932931
+A-Share Stock Per-Side Cost (bps) where Proposed Total Portfolio CAGR = CSI All Share,0.05201585747651305,131.63634495739097,10.125872689030075

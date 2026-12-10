@@ -1,0 +1,17 @@
+{
+  "outputs/v5_global_assets/run_20261122T092556734727Z/calendar_XSHG.csv": "203b731d449cca866045eeb28ce23a51b753e567e73863f0ea3bf4c8b0235af2",
+  "outputs/v5_global_assets/run_20261122T092556734727Z/v5_cny_daily.csv": "218bed7b9154b783e03aa72fb098f9b40cbe6c35075c5323e8bb8f5be4bdcd52",
+  "outputs/v5_global_assets/run_20261122T092556734727Z/series/USD_CNY.csv": "2c01e8bfc2d30b8f18270b401c4cdf47ae6a15084e9c842447fb4d14d5505fe2",
+  "outputs/v5_global_assets/run_20261122T092556734727Z/series/IVV.csv": "7885e6044ac104f96fae9a4d9148c3fea02bde10a0463787bc1994478e67a0b1",
+  "outputs/v5_global_assets/run_20261122T092556734727Z/series/BIL.csv": "a43b29c5446eb1c54168f3667155346bd6f7209e6c646206c476cc23d804d7b0",
+  "outputs/v5_global_assets/run_20261122T092556734727Z/series/IEF.csv": "99ee6717522563ab085dd0c4e03a189491aa15a256e803306c1a42014d0fa765",
+  "outputs/v5_global_assets/run_20261122T092556734727Z/series/GLD.csv": "29473883644f8f024f425878a3124720804f8f1f32ef1175e32e3c45dc7fee7f",
+  "outputs/v5_global_assets/run_20261122T092556734727Z/series/AQMIX.csv": "61adeb26121179fcfe0b6539dde5cd1a4fa2724fb1a46504eeccc09239a69778",
+  "outputs/v5_global_assets/run_20261122T092556734727Z/calendar_XNYS.csv": "23f9f9c6908d741177656021f845724cfef7daed4c414cd62684ce0f6b2c1f02",
+  "outputs/v5_global_assets/run_20261122T092556734727Z/run_manifest.json": "96edb9edf7f4a9ad7761a50985de2ae59d77dfb8035b3ad00578cdba6203b9a7",
+  "outputs/v5_3/fx_source/sw_v52_safe_parity_1994_2025.xlsx": "fe54b082d65ae5acc5e244f4ffb1402f4593102d1fdacbd7e7a9d3fbc50d4872",
+  "outputs/v5_3/fx_source/sw_v52_safe_parity_2026-01-01_2026-09-17.html": "97288c35b261fc22626de026f04655b48d5fd5d85c375bf3762f4e34b1fbbb33",
+  "outputs/v5_further_evaluation/allocation/chinaamc_003003_cash_wealth.csv": "4465a49c33563b17d7412db6e48db0e864b76c9dde471c1e2ba4df9c1b745b9b",
+  "outputs/v5_global_assets/run_20261122T092556734727Z/asset_catalog.csv": "d5194595972e69e92307ba2cfe5b246c9896e970098dc90435673d21b5f8a413",
+  "outputs/v5_global_assets/run_20261122T092556734727Z/coverage.csv": "b3cf4e90220f2e3b8aeaef71ac08eb25776806e37bbe0b4eac270052958ce194"
+}

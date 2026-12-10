@@ -1,0 +1,5 @@
+fx_mode,arm,absolute_cagr_error,absolute_max_drawdown_error
+observed_spot_fx,FIXED_BASKET,0.0,0.0
+observed_spot_fx,CNY_CASH,5.551115123125783e-17,0.0
+constant_fx_counterfactual,FIXED_BASKET,2.7755575615628914e-17,5.551115123125783e-17
+constant_fx_counterfactual,CNY_CASH,5.551115123125783e-17,0.0

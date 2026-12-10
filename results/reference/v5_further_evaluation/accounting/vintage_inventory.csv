@@ -1,0 +1,4 @@
+source,archive_files,archive_rows,study_period_rows,report_types,study_period_update_flag_0,study_period_update_flag_1,study_period_pre_adjustment_type_5_rows,study_period_repeated_company_periods
+income,36,340880,274281,1,119139,155142,0,0
+balancesheet,36,334200,267716,1,125809,141907,0,0
+cashflow,28,305048,272854,1,110518,162336,0,0

@@ -1,0 +1,58 @@
+{
+  "source": "change_in_point_rf_rf_v1",
+  "copied_sources": [
+    {
+      "file": "__init__.py",
+      "sha256": "5a00ecead6c61691a29fd737b0ce9183042dd717498b4453e96b7356e20b3372"
+    },
+    {
+      "file": "cache.py",
+      "sha256": "5ef88154c5b2c6321fb2b21b15e734b3815500b9f48653372179eb07717c912f"
+    },
+    {
+      "file": "config.py",
+      "sha256": "5e94bf4997e3ef3d3b99ffae4e07aecc52e96f04aaaa06ff42f645beb3391c82"
+    },
+    {
+      "file": "data.py",
+      "sha256": "023f76236f337aa0bf6533ff07cfbb1e9843ba2b186380e505834893c8c7e01e"
+    },
+    {
+      "file": "diagnostics.py",
+      "sha256": "90451179d1e7deb9046642e372f45df227d54cc4ba0559e059e0f4673a0b9661"
+    },
+    {
+      "file": "features.py",
+      "sha256": "4b93f36d8686eb6a3d52b2461a4f8dbb6a324f61f3d9c871c2ace88c907269b2"
+    },
+    {
+      "file": "ledgers.py",
+      "sha256": "8bd92b4beb10a349a78fca519b9fb639eff4a13b8b8fb6a481d775dae46e5fe3"
+    },
+    {
+      "file": "models.py",
+      "sha256": "6c3bc39fc910bee266a5876dd30dbde7ee29be2157550fc7d80958bcf7a18e3c"
+    },
+    {
+      "file": "panels.py",
+      "sha256": "ea36519c3cb14edccf4cfd388a29cb4e2edc7c097d0a31e1026734e632dbaa2f"
+    },
+    {
+      "file": "pipeline.py",
+      "sha256": "076676a13c066ce12481badacd4def5ee629d5996523e45b87d4f21b7a703a13"
+    },
+    {
+      "file": "portfolio.py",
+      "sha256": "08074fe0d3198b543025ed8532525adcb72e0914db709b1c17779f3d3a2cdb1c"
+    },
+    {
+      "file": "runtime.py",
+      "sha256": "f8063454896fbab76fe7cd5d4e7c00094dfc274768c1a0d55569c3e7a8725d9f"
+    },
+    {
+      "file": "storage.py",
+      "sha256": "9a46d4b1c16b43c87693670623fac5e6e14db13561ea9d9455d038b944ac51ec"
+    }
+  ],
+  "note": "Frozen V1.2 RF/data/core snapshot. V2 modifications are recorded separately."
+}

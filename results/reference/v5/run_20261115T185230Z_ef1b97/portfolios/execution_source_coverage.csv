@@ -1,0 +1,6 @@
+gate,verified,qualification
+official_exchange_calendar,False,UNION_OF_OBSERVED_STOCK_QUOTES; NOT_VERIFIED_OFFICIAL_CALENDAR
+daily_price_limits,False,Presence still needs source coverage validation
+daily_suspensions,False,Presence still needs source coverage validation
+corporate_actions_terminal_outcomes,False,Adjusted-price research ledger is a proxy until verified
+historical_cost_schedule,False,Illustrative bps assumptions are separate

@@ -1,0 +1,35 @@
+factor_1,name_1,group_1,factor_2,name_2,group_2,mean_spearman_corr,abs_corr
+F14,current_ratio,Balance-Sheet Liquidity,F15,quick_ratio,Balance-Sheet Liquidity,0.9196940419496582,0.9196940419496582
+F33,mean_turnover_21,Share Turnover,F34,mean_turnover_63,Share Turnover,0.892068778186192,0.892068778186192
+F05,roe_ttm,Quality & Profitability,F06,roa_ttm,Quality & Profitability,0.8905134460086722,0.8905134460086722
+F42,free_cashflow_yield_ttm,Valuation,F43,free_cashflow_margin_ttm,Valuation,0.8877585883731377,0.8877585883731377
+F24,log_total_market_cap,Firm Size,F25,log_circulating_market_cap,Firm Size,0.8807342723120113,0.8807342723120113
+F36,ma_distance_20,Technical & Price Trend,F38,rsi_14,Technical & Price Trend,0.8797415000073449,0.8797415000073449
+F31,volatility_63,Idiosyncratic / Total Volatility,F32,volatility_126,Idiosyncratic / Total Volatility,0.8650922298222642,0.8650922298222642
+F18,parent_profit_growth_yoy,Fundamental Growth,F20,roe_change_yoy,Fundamental Growth,0.8389693395966384,0.8389693395966384
+F37,ma_distance_60,Technical & Price Trend,F38,rsi_14,Technical & Price Trend,0.836881097691899,0.836881097691899
+F06,roa_ttm,Quality & Profitability,F08,net_margin_ttm,Quality & Profitability,0.8292384702219383,0.8292384702219383
+F26,momentum_21,Price Momentum / Reversal,F38,rsi_14,Technical & Price Trend,0.8134502859378143,0.8134502859378143
+F11,liabilities_to_assets,Financial Structure,F14,current_ratio,Balance-Sheet Liquidity,-0.8117671725633776,0.8117671725633776
+F11,liabilities_to_assets,Financial Structure,F15,quick_ratio,Balance-Sheet Liquidity,-0.8095854214165104,0.8095854214165104
+F09,cash_conversion_ttm,Quality & Profitability,F10,accruals_to_assets,Quality & Profitability,-0.8007885308630084,0.8007885308630084
+F30,volatility_21,Idiosyncratic / Total Volatility,F31,volatility_63,Idiosyncratic / Total Volatility,0.7941034407332979,0.7941034407332979
+F36,ma_distance_20,Technical & Price Trend,F39,normalized_macd_histogram,Technical & Price Trend,0.7859003603983784,0.7859003603983784
+F26,momentum_21,Price Momentum / Reversal,F37,ma_distance_60,Technical & Price Trend,0.7844187927003197,0.7844187927003197
+F27,momentum_63,Price Momentum / Reversal,F37,ma_distance_60,Technical & Price Trend,0.7730893925127985,0.7730893925127985
+F26,momentum_21,Price Momentum / Reversal,F36,ma_distance_20,Technical & Price Trend,0.7717294762441352,0.7717294762441352
+F37,ma_distance_60,Technical & Price Trend,F40,drawdown_63,Technical & Price Trend,0.7545112241743421,0.7545112241743421
+F01,earnings_yield,Valuation,F05,roe_ttm,Quality & Profitability,0.7506023384571557,0.7506023384571557
+F05,roe_ttm,Quality & Profitability,F08,net_margin_ttm,Quality & Profitability,0.7296841743219739,0.7296841743219739
+F03,operating_cashflow_yield,Valuation,F09,cash_conversion_ttm,Quality & Profitability,0.7077723148415767,0.7077723148415767
+F11,liabilities_to_assets,Financial Structure,F12,noncurrent_liabilities_to_equity,Financial Structure,0.6972052560971904,0.6972052560971904
+F38,rsi_14,Technical & Price Trend,F40,drawdown_63,Technical & Price Trend,0.6954359264147522,0.6954359264147522
+F03,operating_cashflow_yield,Valuation,F42,free_cashflow_yield_ttm,Valuation,0.6908285578847261,0.6908285578847261
+F36,ma_distance_20,Technical & Price Trend,F37,ma_distance_60,Technical & Price Trend,0.6897863298834025,0.6897863298834025
+F30,volatility_21,Idiosyncratic / Total Volatility,F32,volatility_126,Idiosyncratic / Total Volatility,0.6775611424002412,0.6775611424002412
+F31,volatility_63,Idiosyncratic / Total Volatility,F34,mean_turnover_63,Share Turnover,0.671554009396952,0.671554009396952
+F30,volatility_21,Idiosyncratic / Total Volatility,F33,mean_turnover_21,Share Turnover,0.6617640105322412,0.6617640105322412
+F31,volatility_63,Idiosyncratic / Total Volatility,F33,mean_turnover_21,Share Turnover,0.6591682846846386,0.6591682846846386
+F32,volatility_126,Idiosyncratic / Total Volatility,F34,mean_turnover_63,Share Turnover,0.6586863951978345,0.6586863951978345
+F03,operating_cashflow_yield,Valuation,F10,accruals_to_assets,Quality & Profitability,-0.6578953164456861,0.6578953164456861
+F17,sales_growth_yoy,Fundamental Growth,F54,investment_efficiency_gap,Operating & Investment Efficiency,0.6515558666378258,0.6515558666378258
